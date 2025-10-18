@@ -1,0 +1,32 @@
+Extra materials:
+https://sdsclub.com/machine-learning-a-z-tips-and-resources
+
+Kernel docs:
+https://data-flair.training/blogs/svm-kernel-functions/
+
+Extra Course:
+https://datamastersclub.com/learning-paths/become-a-machine-learning-engineer/
+
+Index Collection:
+http://yann.lecun.com/exdb/publis/pdf/
+
+Machine Learning Research Papers:
+https://proceedings.mlr.press/v15/
+
+Read
+https://stats.stackexchange.com/questions/154879/a-list-of-cost-functions-used-in-neural-networks-alongside-applications
+
+A Neural Network in 13 lines of Python (Part 2 - Gradient Descent)
+https://iamtrask.github.io/2015/07/27/python-network-part2/
+
+Read Research papers: https://cs.nju.edu.cn/main.htm
+
+Read this blog for The-9-Deep-Learning-Papers-You-Need-To-Know-About:
+https://adeshpande3.github.io/The-9-Deep-Learning-Papers-You-Need-To-Know-About.html
+
+A friendly Introduction to Cross-Entropy Loss
+https://rdipietro.github.io/friendly-intro-to-cross-entropy-loss/
+
+PCA(Principal Component Analysis)
+https://plotly.com/python/pca-visualization/
+https://setosa.io/ev/principal-component-analysis/
